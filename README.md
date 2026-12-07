@@ -48,6 +48,7 @@ Update this list according to your actual project:
 - HTML5
 - CSS3
 - JavaScript
+- Bootstrab
 - Responsive Web Design
 
 ## 🚀 Getting Started
